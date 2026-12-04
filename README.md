@@ -2,6 +2,8 @@
 
 Software engineer, founder, and builder based in St. Louis, Missouri.
 
+[LinkedIn](https://www.linkedin.com/in/robert-c-schupp/)
+
 I've spent my career solving complex problems, building software, mentoring engineers, and exploring better ways to use technology. I'm particularly interested in how AI changes the way we think, create, collaborate, and build.
 
 ## Current projects
