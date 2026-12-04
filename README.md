@@ -9,7 +9,7 @@ I've spent my career solving complex problems, building software, mentoring engi
 ## Current projects
 
 - **[FiscalWeave](https://github.com/a2345sooted/fiscalweave)** — An open-source, agent-native toolkit for interconnected personal and business financial decisions. In active development.
-- **Blackjax Labs** — Independent technology consulting, engineering, and product development.
+- **Blackjax** — Independent technology consulting, engineering, and product development.
 - **Ascendra** — An ambitious product exploring the intersection of artificial intelligence, personal growth, and immersive experiences. Currently under development.
 
 ## Areas of interest
